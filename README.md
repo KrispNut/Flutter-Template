@@ -1,14 +1,13 @@
-# \# Flutter Template 🚀
+# 🐦 Flutter Template
 
-# 
-
-# This is my personal Flutter template repo.  
-
-# I use it as a base project to quickly start new apps without rewriting the same boilerplate code again and again.  
-
-# 
-
-# Nothing fancy here — just a clean starter setup I can clone and build on.  
+A **clean and minimal Flutter starter template** to kickstart new projects without rewriting the same boilerplate code again and again.  
+This repository serves as my personal base project for faster app development.
 
 
 
+## 📥 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/KrispNut/Flutter-Template.git
