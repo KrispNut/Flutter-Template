@@ -1,5 +1,5 @@
-import 'package:codearchitecture/core/theme/app_colors.dart';
-import 'package:codearchitecture/core/theme/textfont_styles.dart';
+import '/core/theme/app_colors.dart';
+import '/core/theme/textfont_styles.dart';
 import 'package:flutter/material.dart';
 // import 'package:lottie/lottie.dart';
 
@@ -11,7 +11,8 @@ class CustomLoading extends StatelessWidget {
     return Center(
       child: Container(
         padding: const EdgeInsets.all(20),
-        decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(10)),
+        decoration: BoxDecoration(
+            color: Colors.white, borderRadius: BorderRadius.circular(10)),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -22,7 +23,9 @@ class CustomLoading extends StatelessWidget {
             //   fit: BoxFit.contain,
             // ),
             const SizedBox(height: 16),
-            Text("Please wait...", style: getSemiBoldStyle(color: AppColors.textColor, fontSize: 20)),
+            Text("Please wait...",
+                style:
+                    getSemiBoldStyle(color: AppColors.textColor, fontSize: 20)),
           ],
         ),
       ),

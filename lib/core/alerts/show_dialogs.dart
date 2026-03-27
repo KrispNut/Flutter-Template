@@ -1,6 +1,6 @@
-import 'package:codearchitecture/core/shared/widgets/custom_button.dart';
-import 'package:codearchitecture/core/theme/app_colors.dart';
-import 'package:codearchitecture/core/theme/textfont_styles.dart';
+import '/core/shared/widgets/custom_button.dart';
+import '/core/theme/app_colors.dart';
+import '/core/theme/textfont_styles.dart';
 import 'package:flutter/material.dart';
 
 class Dialogs {
@@ -21,7 +21,8 @@ class Dialogs {
       context: context,
       barrierDismissible: true,
       builder: (BuildContext dialogContext) {
-        final isLandscape = MediaQuery.of(dialogContext).orientation == Orientation.landscape;
+        final isLandscape =
+            MediaQuery.of(dialogContext).orientation == Orientation.landscape;
         final dialogWidth = isLandscape
             ? MediaQuery.of(dialogContext).size.width * 0.5
             : MediaQuery.of(dialogContext).size.width;
@@ -47,14 +48,16 @@ class Dialogs {
                   if (title != null)
                     Text(
                       title,
-                      style: getMediumStyle(color: AppColors.textColor, fontSize: 20),
+                      style: getMediumStyle(
+                          color: AppColors.textColor, fontSize: 20),
                       textAlign: TextAlign.center,
                     ),
                   if (message != null) ...[
                     const SizedBox(height: 8),
                     Text(
                       message,
-                      style: getRegularStyle(color: AppColors.textColor2, fontSize: 14),
+                      style: getRegularStyle(
+                          color: AppColors.textColor2, fontSize: 14),
                       textAlign: TextAlign.center,
                     ),
                   ],
@@ -86,9 +89,10 @@ class Dialogs {
                             },
                             color: positiveColor ?? AppColors.btnColorPrimary,
                             label: positiveLabel,
-                            widget:
-                                positiveLabelWidget ??
-                                Text(positiveLabel, style: getMediumStyle(color: Colors.white, fontSize: 16)),
+                            widget: positiveLabelWidget ??
+                                Text(positiveLabel,
+                                    style: getMediumStyle(
+                                        color: Colors.white, fontSize: 16)),
                           ),
                         ),
                       ),
@@ -115,7 +119,8 @@ class Dialogs {
       context: context,
       barrierDismissible: false,
       builder: (BuildContext dialogContext) {
-        final isLandscape = MediaQuery.of(dialogContext).orientation == Orientation.landscape;
+        final isLandscape =
+            MediaQuery.of(dialogContext).orientation == Orientation.landscape;
         final dialogWidth = isLandscape
             ? MediaQuery.of(dialogContext).size.width * 0.5
             : MediaQuery.of(dialogContext).size.width;
@@ -149,7 +154,8 @@ class Dialogs {
                   // ✅ Title
                   Text(
                     title,
-                    style: getMediumStyle(color: AppColors.textColor, fontSize: 20),
+                    style: getMediumStyle(
+                        color: AppColors.textColor, fontSize: 20),
                     textAlign: TextAlign.center,
                   ),
 
@@ -166,7 +172,9 @@ class Dialogs {
                         },
                         color: okColor ?? AppColors.btnColorPrimary,
                         label: okLabel,
-                        widget: Text(okLabel, style: getMediumStyle(color: Colors.white, fontSize: 16)),
+                        widget: Text(okLabel,
+                            style: getMediumStyle(
+                                color: Colors.white, fontSize: 16)),
                       ),
                     ),
                   ),

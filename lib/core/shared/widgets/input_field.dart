@@ -1,5 +1,5 @@
-import 'package:codearchitecture/core/theme/app_colors.dart';
-import 'package:codearchitecture/core/theme/textfont_styles.dart';
+import '/core/theme/app_colors.dart';
+import '/core/theme/textfont_styles.dart';
 import 'package:flutter/material.dart';
 
 class InputField extends StatefulWidget {
@@ -62,7 +62,9 @@ class _InputFieldState extends State<InputField> {
         decoration: BoxDecoration(
           color: Colors.white,
           border: Border.all(
-            color: _isFocused ? AppColors.textFieldBorderColorSlct : AppColors.textFieldBorderColor,
+            color: _isFocused
+                ? AppColors.textFieldBorderColorSlct
+                : AppColors.textFieldBorderColor,
             width: 1,
           ),
           borderRadius: BorderRadius.circular(8.0),
@@ -76,9 +78,10 @@ class _InputFieldState extends State<InputField> {
                 child: TextField(
                   obscureText: widget.isPassword ? _obscureText : false,
                   focusNode: _focusNode,
-                  textInputAction:
-                      widget.textInputAction ??
-                      (widget.nextFocusNode != null ? TextInputAction.next : TextInputAction.done),
+                  textInputAction: widget.textInputAction ??
+                      (widget.nextFocusNode != null
+                          ? TextInputAction.next
+                          : TextInputAction.done),
                   onSubmitted: (_) {
                     if (widget.nextFocusNode != null) {
                       widget.nextFocusNode!.requestFocus();
@@ -88,11 +91,13 @@ class _InputFieldState extends State<InputField> {
                   },
                   decoration: InputDecoration.collapsed(
                     hintText: widget.hint,
-                    hintStyle: getRegularStyle(color: AppColors.textFieldHintColor),
+                    hintStyle:
+                        getRegularStyle(color: AppColors.textFieldHintColor),
                   ),
                   controller: widget.controller,
                   maxLines: 1,
-                  style: getRegularStyle(color: AppColors.textFieldTextColor, fontSize: 14),
+                  style: getRegularStyle(
+                      color: AppColors.textFieldTextColor, fontSize: 14),
                 ),
               ),
             ),

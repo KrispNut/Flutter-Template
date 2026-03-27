@@ -1,5 +1,5 @@
-import 'package:codearchitecture/core/constants/app_constants.dart';
-import 'package:codearchitecture/features/authentication/signin/repository.dart';
+import '/core/constants/app_constants.dart';
+import '/features/authentication/signin/repository.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 

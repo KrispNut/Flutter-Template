@@ -1,5 +1,5 @@
 import 'dart:convert';
-import 'package:codearchitecture/core/constants/app_constants.dart';
+import '/core/constants/app_constants.dart';
 import 'package:dio/dio.dart';
 
 class ExceptionHandler {
@@ -24,11 +24,13 @@ class ExceptionHandler {
         break;
 
       case DioExceptionType.connectionError:
-        AppConstants.showToast("No internet connection. Please check your network.");
+        AppConstants.showToast(
+            "No internet connection. Please check your network.");
         break;
 
       case DioExceptionType.unknown:
-        AppConstants.showToast("An unexpected error occurred. Please try again.");
+        AppConstants.showToast(
+            "An unexpected error occurred. Please try again.");
         break;
     }
   }
@@ -38,11 +40,13 @@ class ExceptionHandler {
 
     switch (response.statusCode) {
       case 400:
-        AppConstants.showToast("Something went wrong ${_extractErrorMessage(response)}");
+        AppConstants.showToast(
+            "Something went wrong ${_extractErrorMessage(response)}");
         break;
 
       case 401:
-        AppConstants.showToast("unauthorized ${_extractErrorMessage(response)}");
+        AppConstants.showToast(
+            "unauthorized ${_extractErrorMessage(response)}");
         break;
 
       case 403:
@@ -54,7 +58,8 @@ class ExceptionHandler {
         break;
 
       case 422:
-        AppConstants.showToast("Validation Error: ${_extractErrorMessage(response)}");
+        AppConstants.showToast(
+            "Validation Error: ${_extractErrorMessage(response)}");
         break;
 
       case 500:
@@ -69,7 +74,8 @@ class ExceptionHandler {
 
   static String _extractErrorMessage(Response response) {
     try {
-      final decoded = response.data is String ? jsonDecode(response.data) : response.data;
+      final decoded =
+          response.data is String ? jsonDecode(response.data) : response.data;
       if (decoded is Map && decoded.containsKey('message')) {
         return decoded['message'];
       }

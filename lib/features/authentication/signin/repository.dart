@@ -1,4 +1,4 @@
-import 'package:codearchitecture/services/api_service.dart';
+import '/services/api_service.dart';
 import 'package:flutter/foundation.dart';
 
 class SignInRepository {

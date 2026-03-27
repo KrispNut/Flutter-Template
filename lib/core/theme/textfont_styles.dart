@@ -1,4 +1,4 @@
-import 'package:codearchitecture/core/theme/fonts_manager.dart';
+import '/core/theme/fonts_manager.dart';
 import 'package:flutter/material.dart';
 
 TextStyle _getTextStyle(double fontSize, FontWeight fontWeight, Color color) {

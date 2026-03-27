@@ -1,5 +1,5 @@
-import 'package:codearchitecture/core/theme/app_colors.dart';
-import 'package:codearchitecture/core/theme/textfont_styles.dart';
+import '/core/theme/app_colors.dart';
+import '/core/theme/textfont_styles.dart';
 import 'package:flutter/material.dart';
 
 class CustomButton extends StatelessWidget {
@@ -41,11 +41,11 @@ class CustomButton extends StatelessWidget {
           children: [
             Text(
               label,
-              style:
-                  style ??
+              style: style ??
                   getMediumStyle(
                     fontSize: 14,
-                    color: color == AppColors.btnColorPrimary || color == AppColors.btnDisabledLightGreyColor
+                    color: color == AppColors.btnColorPrimary ||
+                            color == AppColors.btnDisabledLightGreyColor
                         ? AppColors.textColor1
                         : AppColors.textColorPrimary,
                   ),
@@ -53,7 +53,9 @@ class CustomButton extends StatelessWidget {
             widget == null
                 ? Container()
                 : Container(
-                    child: Padding(padding: const EdgeInsets.fromLTRB(5, 2, 0, 0), child: widget),
+                    child: Padding(
+                        padding: const EdgeInsets.fromLTRB(5, 2, 0, 0),
+                        child: widget),
                   ),
           ],
         ),

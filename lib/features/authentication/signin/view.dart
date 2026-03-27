@@ -1,7 +1,7 @@
-import 'package:codearchitecture/core/shared/widgets/custom_button.dart';
-import 'package:codearchitecture/core/shared/widgets/input_field.dart';
-import 'package:codearchitecture/core/theme/app_colors.dart';
-import 'package:codearchitecture/core/theme/textfont_styles.dart';
+import '/core/shared/widgets/custom_button.dart';
+import '/core/shared/widgets/input_field.dart';
+import '/core/theme/app_colors.dart';
+import '/core/theme/textfont_styles.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -30,7 +30,8 @@ class LoginScreen extends StatelessWidget {
                       builder: (context, constraints) {
                         return SingleChildScrollView(
                           child: ConstrainedBox(
-                            constraints: BoxConstraints(minHeight: constraints.maxHeight),
+                            constraints: BoxConstraints(
+                                minHeight: constraints.maxHeight),
                             child: IntrinsicHeight(
                               child: Column(
                                 mainAxisAlignment: MainAxisAlignment.end,
@@ -47,38 +48,54 @@ class LoginScreen extends StatelessWidget {
                                       ),
                                     ),
                                     child: Padding(
-                                      padding: const EdgeInsets.fromLTRB(16, 24, 16, 20),
+                                      padding: const EdgeInsets.fromLTRB(
+                                          16, 24, 16, 20),
                                       child: Column(
                                         children: [
                                           Text(
                                             "Login Account",
-                                            style: getSemiBoldStyle(fontSize: 20, color: AppColors.textColor),
+                                            style: getSemiBoldStyle(
+                                                fontSize: 20,
+                                                color: AppColors.textColor),
                                           ),
                                           const SizedBox(height: 16),
                                           Align(
                                             alignment: Alignment.centerLeft,
-                                            child: Text("Email", style: getRegularStyle(color: AppColors.textColor)),
+                                            child: Text("Email",
+                                                style: getRegularStyle(
+                                                    color:
+                                                        AppColors.textColor)),
                                           ),
                                           const SizedBox(height: 8),
                                           InputField(
                                             hint: "Enter Email Address",
-                                            controller: controller.emailController,
-                                            focusNode: controller.emailFocusNode,
-                                            nextFocusNode: controller.passwordFocusNode,
-                                            textInputAction: TextInputAction.next,
+                                            controller:
+                                                controller.emailController,
+                                            focusNode:
+                                                controller.emailFocusNode,
+                                            nextFocusNode:
+                                                controller.passwordFocusNode,
+                                            textInputAction:
+                                                TextInputAction.next,
                                           ),
                                           const SizedBox(height: 16),
                                           Align(
                                             alignment: Alignment.centerLeft,
-                                            child: Text("Password", style: getRegularStyle(color: AppColors.textColor)),
+                                            child: Text("Password",
+                                                style: getRegularStyle(
+                                                    color:
+                                                        AppColors.textColor)),
                                           ),
                                           const SizedBox(height: 8),
                                           InputField(
                                             hint: "Enter Password",
-                                            controller: controller.passwordController,
+                                            controller:
+                                                controller.passwordController,
                                             isPassword: true,
-                                            focusNode: controller.passwordFocusNode,
-                                            textInputAction: TextInputAction.done,
+                                            focusNode:
+                                                controller.passwordFocusNode,
+                                            textInputAction:
+                                                TextInputAction.done,
                                           ),
                                           const SizedBox(height: 20),
                                           CustomButton(
@@ -94,7 +111,9 @@ class LoginScreen extends StatelessWidget {
                                             ),
                                           ),
                                           const SizedBox(height: 10),
-                                          Text("Version 1.0.0", style: getRegularStyle(color: AppColors.textColor)),
+                                          Text("Version 1.0.0",
+                                              style: getRegularStyle(
+                                                  color: AppColors.textColor)),
                                           const SizedBox(height: 10),
                                         ],
                                       ),
